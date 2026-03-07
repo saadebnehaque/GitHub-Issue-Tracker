@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - GitHub Issues Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+        --font-geist: 'Geist',ui-sans-serif, system-ui;
+      }
+    </style>
+</head>
+
+<body class="flex items-center justify-center font-geist bg-[#F8FAFC] h-screen w-screen py-15 px-61.25">
+    <div class="shadow-[0_5px_10px_0_#00000014] rounded-lg bg-white min-w-130 min-h-185.75 p-8 space-y-6">
+        <div class=" space-y-6 text-center">
+            <div class="flex justify-center">
+                <img src="./assets/github-logo.png" alt="GitHub Logo">
+            </div>
+            <div class="space-y-1">
+                <h2 class="text-2xl font-semibold text-[#1F2937]">GitHub Issues Tracker</h2>
+                <p class="text-[#64748B]">Sign in to manage your issues</p>
+            </div>
+        </div>
+
+        <div class="space-y-4">
+            <form class="space-y-4">
+                <div class="space-y-2">
+                    <label for="userName" class="block font-medium text-[#3D3746]">Username</label>
+                    <div class="space-y-1.5">
+                        <input type="text" placeholder="Enter Username" id="userName" class="input w-full">
+                        <p class="text-primary text-[14px]">Default: admin</p>
+                    </div>
+                </div>
+                <div class="space-y-2">
+                    <label for="password" class="block font-medium text-[#3D3746]">Password</label>
+                    <div class="space-y-1.5">
+                        <input type="password" placeholder="Enter Password" id="password" class="input w-full">
+                        <p class="text-primary text-[14px]">Default: admin123</p>
+                    </div>
+                </div>
+                <button class="w-full btn btn-primary" type="submit">Sign In</button>
+            </form>
+        </div>
+        <div class="flex items-center">
+            <div class="grow border-t border-[#0303d1]"></div>
+            <span class="shrink mx-4 text-[#1F2937] font-medium text-sm">OR</span>
+            <div class="grow border-t border-[#2525b8]"></div>
+        </div>
+        <div class="text-center space-y-2">
+            <p class="text-[#64748B] text-[14px]">Demo Credentials:</p>
+            <div class="p-6 space-y-0.5">
+                <p class="font-semibold text-[#text-[#1F2937]">Username: <span class="font-normal">admin</span></p>
+                <p class="text-[#1F2937] font-semibold">Password: <span class="font-normal">admin123</span></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
